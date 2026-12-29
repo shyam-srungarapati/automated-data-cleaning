@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Email,Salary,JoinDate,City
+101,Shyam,22,shyam@gmail.com,25000,2026-01-12,Hyderabad
+102,Rahul,25,rahul@gmail.com,30000,2026-01-15,Chennai
+103,Priya,,priya@gmail.com,35000,15/01/2026,Bangalore
+104,Anil,28,anil@gmail.com,40000,2026-01-18,Hyderabad
+104,Anil,28,anil@gmail.com,40000,2026-01-18,Hyderabad
+105,Meena,abc,meena@gmail.com,45000,2026-01-20,Chennai
+106,Kiran,30,,50000,2026-01-22,Bangalore
+107,Arjun,27,arjun@gmail.com,not available,2026-01-25,Hyderabad
+108,Sita,24,sita@gmail.com,38000,25/01/2026,Chennai
+109,Ravi,29,ravi@gmail.com,42000,2026-01-28,Bangalore
